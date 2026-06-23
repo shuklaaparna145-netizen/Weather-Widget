@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://shuklaaparna145-netizen.github.io/Weather-Widget/">
+    <img src="https://img.shields.io/badge/🌤️-Open%20Weather%20Widget-success?style=for-the-badge">
+  </a>
+</p>
 # 🌤️ Weather Widget
 
 A simple and responsive Weather Widget built using **HTML, CSS, and JavaScript**. It allows users to search for a city and view its current temperature using the Open-Meteo API.
